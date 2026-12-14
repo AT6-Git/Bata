@@ -9,3 +9,7 @@ Anyways, this is a fork. The original repository is right here: https://github.c
 There were some errors in the original code, so this is my revised version.
 
 Enjoy, I guess.
+
+
+# Why, like every single coding language known to mankind? Why the hell not.
+Got bored, started making this in like 8 other languages
